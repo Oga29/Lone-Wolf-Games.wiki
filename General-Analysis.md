@@ -21,3 +21,10 @@ Alien Storm is a side-scrolling [beat 'em up](https://en.wikipedia.org/wiki/Beat
 
 ![image](https://user-images.githubusercontent.com/79082037/222971549-44b73a0e-556a-4892-b37e-bf473e4549da.png)
 
+### Streets of Rage
+
+Streets of Rage is a [beat 'em up](https://en.wikipedia.org/wiki/Beat_%27em_up) featuring aspects of [Double Dragon](https://en.wikipedia.org/wiki/Double_Dragon) and [Final Fight](https://en.wikipedia.org/wiki/Final_Fight). Players act as Adam, Axel, or Blaze who saves the city from being overtaken by a criminal syndicate led by Mr. X. The three traverse eight levels and all have a total of 40 moves, such as headbutts, backslams, and reverse kicks. Surrounding the landscape are weapons that can be used to attack enemies, such as knives, glass bottles, pipes, and baseball bats, and food items that increase [energy](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms#energy), such as apples and chicken. 
+
+![image](https://user-images.githubusercontent.com/79082037/222971846-ee8dce01-b848-487c-8f2b-18ee24cec9c6.png)
+
+
