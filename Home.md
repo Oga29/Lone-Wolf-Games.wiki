@@ -1,3 +1,13 @@
+# Page content
+
+* [Lone Wolf Games: Altered Beast](https://github.com/Oga29/Lone-Wolf-Games/wiki#lone-wolf-games-altered-beast)
+* [Team Photo](https://github.com/Oga29/Lone-Wolf-Games/wiki#team-photo)
+* [Altered Beast](https://github.com/Oga29/Lone-Wolf-Games/wiki#altered-beast)
+* [Team Members](https://github.com/Oga29/Lone-Wolf-Games/wiki#team-members)
+* [Sections Index](https://github.com/Oga29/Lone-Wolf-Games/wiki#sections-index)
+
+
+
 # Lone Wolf Games: Altered Beast
 ![image](https://user-images.githubusercontent.com/79082037/222970367-4147409b-0be8-481d-b8c3-ebf9e16d1d6e.png)
 
@@ -20,14 +30,14 @@ Altered Beast is a 1988 beat'em up arcade video game developed and manufactured 
 
 
 # Sections Index
-1. [General Analysis]
+1. [General Analysis](https://github.com/Oga29/Lone-Wolf-Games/wiki/General-Analysis)
 
-2. [Design]
+2. [Design](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design)
 
-3. [UI]
+3. [UI](https://github.com/Oga29/Lone-Wolf-Games/wiki/UI)
 
-4. [Audio]
+4. [Audio](https://github.com/Oga29/Lone-Wolf-Games/wiki/Audio)
 
-5. [Art]
+5. [Art](https://github.com/Oga29/Lone-Wolf-Games/wiki/Art)
 
-6. [External links]
+6. [External links](https://github.com/Oga29/Lone-Wolf-Games/wiki/External-links)
