@@ -14,6 +14,7 @@
 Lone Wolf Games Logo
 
 # Team Photo
+![image](https://user-images.githubusercontent.com/79082037/222988025-fa722592-f471-443a-910d-868a42d2ae9c.png)
 
 
 # Altered Beast
