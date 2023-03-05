@@ -13,3 +13,8 @@ Altered Beast is a 1988 beat'em up arcade video game developed and manufactured 
 ![image](https://user-images.githubusercontent.com/79082037/222970510-099af80d-01be-44e2-a1f0-209a5ab22474.png)
 ![image](https://user-images.githubusercontent.com/79082037/222970527-ffc1b607-ca43-42d8-91d7-ca61ff22b765.png)
 
+# Team Members
+* Everything 
+
+*  Ogylandy Yespagambetov - [Oga29](https://github.com/Oga29)
+
