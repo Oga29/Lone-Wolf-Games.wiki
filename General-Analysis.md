@@ -27,4 +27,19 @@ Streets of Rage is a [beat 'em up](https://en.wikipedia.org/wiki/Beat_%27em_up) 
 
 ![image](https://user-images.githubusercontent.com/79082037/222971846-ee8dce01-b848-487c-8f2b-18ee24cec9c6.png)
 
+# Technical Profile
 
+For the technical profile we used the [Sega genesis](https://en.wikipedia.org/wiki/Sega_Genesis) console as it was used as a first release version of the Altered beast.
+
+![image](https://user-images.githubusercontent.com/79082037/222972540-589696d6-7f71-4bf7-a983-bedd7447a8b4.png) 
+![image](https://user-images.githubusercontent.com/79082037/222972565-5ec412f6-3c48-4107-a59d-edd2525dc1aa.png)
+
+CPU: [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) @ 7.6 MHz 
+![image](https://user-images.githubusercontent.com/79082037/222972689-f35b23e3-3e48-4b14-8370-369caed000a9.png)
+
+Memory: 64 KB RAM, 64 KB VRAM, 8 KB audio RAM
+
+Sound : [Yamaha YM2612](https://en.wikipedia.org/wiki/Yamaha_YM2612) and
+[Texas Instruments SN76489](https://en.wikipedia.org/wiki/Texas_Instruments_SN76489)
+
+Display : Progressive: 320×224, 256×224 (NTSC) or 320×240, 256×240 (PAL) pixels, 512 color palette, 61 colors on-screenInterlaced: 320×448, 256×448 (NTSC) or 320×480, 256×480 (PAL)
