@@ -5,8 +5,8 @@
 
 # Analysis of each level
 
-#Gameplay
+# Gameplay
 
 ## Mechanics
 
-#Controls
+# Controls
