@@ -1,4 +1,14 @@
-# Page on the content
+# Page content
+
+1. [Workflow](https://github.com/Oga29/Lone-Wolf-Games/wiki/UI#workflow)
+
+* * [Start menu](https://github.com/Oga29/Lone-Wolf-Games/wiki/UI#start-menu)
+
+* * [Cutscenes](https://github.com/Oga29/Lone-Wolf-Games/wiki/UI#cutscenes)
+
+
+
+2. [Navigation map](https://github.com/Oga29/Lone-Wolf-Games/wiki/UI#navigation-map)
 
 # Workflow
 The Ui of the game is simple arcade game with no options or whatsoever. Most of the non-gameplay screens are the cutscenes shots that moves from each level
