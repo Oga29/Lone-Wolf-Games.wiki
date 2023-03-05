@@ -1,5 +1,11 @@
 # Page content
 
+* [Mood Analysis](https://github.com/Oga29/Lone-Wolf-Games/wiki/Art#mood-analysis)
+
+* [Sprites](https://github.com/Oga29/Lone-Wolf-Games/wiki/Art#sprites)
+
+* [level analysis](https://github.com/Oga29/Lone-Wolf-Games/wiki/Art#level-art)
+
 # Mood analysis
 
 The general mood of the game is semi epic semi horror game where player is tasked with a mission of rescuing athene. 
