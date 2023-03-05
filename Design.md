@@ -1,6 +1,23 @@
 
 # Page Content
 
+1. [Narrative structure](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#narrative-structure)
+
+2. [Analysis of each level](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#analysis-of-each-level)
+> *  [Stage 1](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#stage-1)
+
+ >*  [Stage 2](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#stage-2)
+
+  >* [Stage 3](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#stage-3)
+
+  >* [Stage 4](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#stage-4)
+
+  >* [Stage 5](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#stage-5)
+
+3. [Gameplay](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#gameplay)
+
+4. [Controls](https://github.com/Oga29/Lone-Wolf-Games/wiki/Design#controls)
+
 # Narrative structure 
 
 The game's premise is that Neff, ruler of the underworld, captures the goddess Athena. Angry, her father, the Olympian god Zeus, decides to choose a champion to save her. Respecting the bravery of Roman Centurions, Zeus resurrects one of them and empowers him as a champion. The game's player character is the resurrected Roman Centurion, given extra power by Zeus so they can battle Neff and his supernatural minions. In the original arcade game, the end credits include the revelation that the whole game actually depicted a staged film production.
